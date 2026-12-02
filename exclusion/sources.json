@@ -20,9 +20,9 @@
         "ru-available-only-inside": 434,
         "telegram": 21
       },
-      "revision": "572d7729c928673419f8fe6ffae6f1c28760b1cd",
-      "sha256": "564fd4758f2d541c1801de3087266b693600df97dadb6233999289d7af9384b2",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/572d7729c928673419f8fe6ffae6f1c28760b1cd/geosite.dat"
+      "revision": "89c5bab200074be961ed699d1e20d11fb0787404",
+      "sha256": "74d504b8ddcd030b81b3179a7bad4ae11433a458f28a0e10a42a191a80982691",
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/89c5bab200074be961ed699d1e20d11fb0787404/geosite.dat"
     }
   }
 }
