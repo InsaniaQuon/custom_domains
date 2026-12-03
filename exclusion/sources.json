@@ -1,9 +1,10 @@
 {
-  "generator_version": "6.0.0",
+  "generator_version": "7.0.0",
   "output_sha256": {
     "exclusion/exclusion-extra.list": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "exclusion/exclusion.dat": "9bf98e6e99e3906cd9683dce35988afe231bf33bd845914d3902c6f65ea036d3",
     "exclusion/exclusion.json": "b1da6d53bfa636f93b935e7343e2178a19c020ed43a291db33762e86f7267452",
+    "exclusion/exclusion.list": "2e5f700e9cbff02852da69a4d1050c37b9aba75278fea999fcd17537fa5a3dfe",
     "exclusion/exclusion.mrs": "7e0fcdf58ed23719905664bfe7cd3772dc469f4f69b0d37dc2b3fe86c8f55c4f",
     "exclusion/exclusion.srs": "2d474494d8a6c19cce4de55cdecfca537be68b0bd2d861f01bcca897e0de6823",
     "exclusion/exclusion.txt": "3b56111eaf0b3ab9c10e3430f0c6459115a9bb06d3038d279ffc1dae153b0bfd"
@@ -17,12 +18,11 @@
     },
     "geosite": {
       "categories": {
-        "ru-available-only-inside": 434,
-        "telegram": 21
+        "ru-available-only-inside": 434
       },
-      "revision": "be8ffa6cf60ffbd516879da2657864bb3b97820c",
-      "sha256": "62d8a7d54eb60e0d370bc842519e7d4e3ee200e6e3c6a8361c90d42d879a98e5",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/be8ffa6cf60ffbd516879da2657864bb3b97820c/geosite.dat"
+      "revision": "6b4124873d4f1269fdbfb93dd260fbb9f8b1ea73",
+      "sha256": "0f1f3348a51e567508aa928f438554c596da7e6af6191b50582997817340ba31",
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/6b4124873d4f1269fdbfb93dd260fbb9f8b1ea73/geosite.dat"
     }
   }
 }

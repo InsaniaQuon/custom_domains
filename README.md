@@ -24,19 +24,25 @@ Repository tree                                         │ Purpose
 │   └── ip-checker.{txt,lst,list,json,srs,mrs,dat}      │ Generated TXT + six formats
 │                                                       │
 ├── category-ai-!cn/                                    │ RunetFreedom AI category
+│   ├── category-ai-!cn.list                            │ Shadowrocket rule-set
 │   ├── category-ai-!cn.mrs                             │ Exact and suffix rules
 │   └── category-ai-!cn-extra.list                      │ Keyword/regex companion
 │                                                       │
 ├── exclusion/                                          │ RU-direct domain union
-│   ├── exclusion.{txt,json,srs,mrs,dat}                │ Typed TXT + client formats
+│   ├── exclusion.{txt,list,json,srs,mrs,dat}           │ Typed TXT + client formats
 │   ├── exclusion-extra.list                            │ Keyword/regex companion
 │   └── sources.json                                    │ Revisions, hashes and counts
 │                                                       │
 ├── telegram/                                           │ Telegram domain and IP unions
-│   ├── telegram_domains.{json,srs,mrs,dat}             │ Domain rules
+│   ├── telegram_domains.{list,json,srs,mrs,dat}        │ Domain rules
 │   ├── telegram_domains-extra.list                     │ Keyword/regex companion
-│   ├── telegram_ips.{json,srs,mrs,dat}                 │ IPv4 + IPv6 in every format
+│   ├── telegram_ips.{list,json,srs,mrs,dat}            │ IPv4 + IPv6 in every format
 │   └── sources.json                                    │ Revisions, hashes and counts
+│                                                       │
+├── itdog/                                              │ Shadowrocket sets from itdog GeoSite
+│   ├── youtube.list                                    │ russia-inside @youtube
+│   ├── google_ai_meet_play.list                        │ Google AI, Meet and Play domains
+│   └── russia_inside.list                              │ Complete russia-inside category
 │                                                       │
 ├── hagezi/                                             │ HaGeZi blocklists
 │   └── {list,dat,mrs}/                                 │ Five lists per format
@@ -136,8 +142,8 @@ Same as `.txt`, but without comments — only domains or subnets.
 
 ### `.list` — text rule-set
 
-One rule per line, without an embedded policy. Suffix domain rules use
-`DOMAIN-SUFFIX`, IPv4 networks use `IP-CIDR`, IPv6 networks use `IP-CIDR6`.
+One rule per line, without an embedded policy. `telegram_ips.list` uses
+`IP-CIDR` for both IP families; `custom_subnets.list` uses `IP-CIDR6` for IPv6.
 
 ### `.json` — sing-box source rule-set
 
