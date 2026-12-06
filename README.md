@@ -28,6 +28,11 @@ Repository tree                                         │ Purpose
 │   ├── category-ai-!cn.mrs                             │ Exact and suffix rules
 │   └── category-ai-!cn-extra.list                      │ Keyword/regex companion
 │                                                       │
+├── category-ip-geo-detect/                             │ RunetFreedom IP geolocation services
+│   ├── category-ip-geo-detect.list                     │ Shadowrocket rule-set
+│   ├── category-ip-geo-detect.mrs                      │ Exact and suffix rules
+│   └── category-ip-geo-detect-extra.list               │ Keyword/regex companion
+│                                                       │
 ├── exclusion/                                          │ RU-direct domain union
 │   ├── exclusion.{txt,list,json,srs,mrs,dat}           │ Typed TXT + client formats
 │   ├── exclusion-extra.list                            │ Keyword/regex companion
@@ -125,6 +130,7 @@ IPv4 and IPv6.** There is no separately maintained IPv4 export.
 | Personal subnets | [SRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/custom/custom_subnets.srs) | [MRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/custom/custom_subnets.mrs) | [DAT](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/custom/custom_subnets.dat) |
 | IP Checker | [SRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/ip-checker/ip-checker.srs) | [MRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/ip-checker/ip-checker.mrs) | [DAT](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/ip-checker/ip-checker.dat) |
 | AI services | — | [MRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/category-ai-!cn/category-ai-!cn.mrs) | — |
+| IP geolocation services | — | [MRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/category-ip-geo-detect/category-ip-geo-detect.mrs) | — |
 | Exclusion | [SRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/exclusion/exclusion.srs) | [MRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/exclusion/exclusion.mrs) | [DAT](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/exclusion/exclusion.dat) |
 | Telegram domains | [SRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/telegram/telegram_domains.srs) | [MRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/telegram/telegram_domains.mrs) | [DAT](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/telegram/telegram_domains.dat) |
 | Telegram IPs | [SRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/telegram/telegram_ips.srs) | [MRS](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/telegram/telegram_ips.mrs) | [DAT](https://raw.githubusercontent.com/InsaniaQuon/custom_domains/main/telegram/telegram_ips.dat) |
