@@ -18,33 +18,33 @@
       "categories": {
         "telegram": 21
       },
-      "revision": "33f3f5db0f4371a010a845893ca1d4af8f252751",
-      "sha256": "28866b5740ba5da5671e9fbe7fd224d543a2923c43110b71e8784c1a94b5e893",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/33f3f5db0f4371a010a845893ca1d4af8f252751/geosite.dat"
+      "revision": "e396f8460d1c327cb67d1eac1621dd8edaa12673",
+      "sha256": "e71c68552affb0d98cc20e73008c7efbf793eb6e6a329010ef85b79be1d70823",
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/e396f8460d1c327cb67d1eac1621dd8edaa12673/geosite.dat"
     },
     "telegram_domains_itdog": {
       "normalized_count": 20,
-      "revision": "f1f371b1d7b83901557fd20c00e281b5f86a8006",
+      "revision": "e89e5a8957989faefadd37df303f44b669716d52",
       "sha256": "13c98dacc0f99a5fccf51ec3f12054f599dbc34e7282348c3722125922834b7a",
-      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/f1f371b1d7b83901557fd20c00e281b5f86a8006/Services/telegram.lst"
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/e89e5a8957989faefadd37df303f44b669716d52/Services/telegram.lst"
     },
     "telegram_ips_runetfreedom": {
       "normalized_count": 12,
-      "revision": "3a74ac64c989573df0db62e1260f784f222257b2",
+      "revision": "da15f5d2338ca64eb8074e192e337a4af751757f",
       "sha256": "53437464eec1ac4396b00e8b6ad427ed0cf54bfac6339575a2cef48d8753e961",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/3a74ac64c989573df0db62e1260f784f222257b2/text/telegram.txt"
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/da15f5d2338ca64eb8074e192e337a4af751757f/text/telegram.txt"
     },
     "telegram_ipv4_itdog": {
       "normalized_count": 10,
-      "revision": "f1f371b1d7b83901557fd20c00e281b5f86a8006",
+      "revision": "e89e5a8957989faefadd37df303f44b669716d52",
       "sha256": "985fc6c3cc167f67baa8d7fb4b27f1b9307f179639c421c0900c0f04b7b63cac",
-      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/f1f371b1d7b83901557fd20c00e281b5f86a8006/Subnets/IPv4/telegram.lst"
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/e89e5a8957989faefadd37df303f44b669716d52/Subnets/IPv4/telegram.lst"
     },
     "telegram_ipv6_itdog": {
       "normalized_count": 4,
-      "revision": "f1f371b1d7b83901557fd20c00e281b5f86a8006",
+      "revision": "e89e5a8957989faefadd37df303f44b669716d52",
       "sha256": "eb9da4fe13d1c6cd9a83044b542bcbabc78abe57058349ea0c0ab0784d8d2b4f",
-      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/f1f371b1d7b83901557fd20c00e281b5f86a8006/Subnets/IPv6/telegram.lst"
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/e89e5a8957989faefadd37df303f44b669716d52/Subnets/IPv6/telegram.lst"
     }
   }
 }
