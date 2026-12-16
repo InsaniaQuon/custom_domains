@@ -12,17 +12,17 @@
   "sources": {
     "exclusion_itdog": {
       "normalized_count": 39,
-      "revision": "e89e5a8957989faefadd37df303f44b669716d52",
+      "revision": "a7be306f6d64cd6847be8e6b2a0e8241a0237a7e",
       "sha256": "1eea61579a34f125cc079f20c55398199ba407efcc3ee87023bee5e4a9ca2671",
-      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/e89e5a8957989faefadd37df303f44b669716d52/Russia/outside-raw.lst"
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/a7be306f6d64cd6847be8e6b2a0e8241a0237a7e/Russia/outside-raw.lst"
     },
     "geosite": {
       "categories": {
         "ru-available-only-inside": 434
       },
-      "revision": "944b91fa487c39abfb26699ef55dcb96cd903bd8",
-      "sha256": "4bc8b06c0e57bac9970e33d687a1a82539e6ad0b44155c960bcba874c244cd9f",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/944b91fa487c39abfb26699ef55dcb96cd903bd8/geosite.dat"
+      "revision": "f9ba6fba468ea90ed60760f0e17e9aad47f8c5d0",
+      "sha256": "396bd2edf21fe8c5b23e0978e1e9943f725e7c81505d6eb4e4b6325c0d4b3383",
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/f9ba6fba468ea90ed60760f0e17e9aad47f8c5d0/geosite.dat"
     }
   }
 }
