@@ -10,6 +10,7 @@ crunchyrollcdn.com
 nyaa.si
 shikimori.io
 shikimori.rip
+shikiimg.com
 
 # books
 fantlab.org
