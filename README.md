@@ -52,9 +52,6 @@ Repository tree                                         │ Purpose
 ├── hagezi/                                             │ HaGeZi blocklists
 │   └── {list,dat,mrs}/                                 │ Five lists per format
 │                                                       │
-├── {txt,lst,list,json,srs,mrs,dat}/                    │ DEPRECATED — 21 copies
-├── runetfreedom_export/                                │ DEPRECATED — 2 AI copies
-│   └── category-ai-!cn/{mrs,list}/                     │ Original AI paths
 └── README.md                                           │ Build and consumer guide
 ```
 
