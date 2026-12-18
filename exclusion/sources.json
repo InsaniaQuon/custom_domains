@@ -1,5 +1,5 @@
 {
-  "generator_version": "9.0.0",
+  "generator_version": "9.0.2",
   "output_sha256": {
     "exclusion/exclusion-extra.list": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "exclusion/exclusion.dat": "9bf98e6e99e3906cd9683dce35988afe231bf33bd845914d3902c6f65ea036d3",
@@ -20,9 +20,9 @@
       "categories": {
         "ru-available-only-inside": 434
       },
-      "revision": "85b17825c7721453b7a2b12d24875d672b664567",
-      "sha256": "00bd6e87322f4ed519332e312fc1b9757b920e9d5d303050a77ed5771598b01f",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/85b17825c7721453b7a2b12d24875d672b664567/geosite.dat"
+      "revision": "da7bd627efc62959290be0a445ddeae18e362f99",
+      "sha256": "a95e23779794d41933815932f34bd1a6fec6de2f64d9f1cdb5a1a9ce42dd822f",
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/da7bd627efc62959290be0a445ddeae18e362f99/geosite.dat"
     }
   }
 }
