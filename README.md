@@ -5,8 +5,8 @@ The lists are provided in multiple text and binary formats.
 
 ## Core versions
 
-- `.srs` files are compiled with **sing-box 1.14.9**.
-- `.mrs` files are compiled with **mihomo 1.19.35**.
+- `.srs` files are compiled with **sing-box 1.14.11**.
+- `.mrs` files are compiled with **mihomo 1.19.36**.
 
 ## Repository structure
 
