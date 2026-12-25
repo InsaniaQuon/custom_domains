@@ -1,5 +1,5 @@
 {
-  "generator_version": "9.0.2",
+  "generator_version": "9.0.3",
   "output_sha256": {
     "telegram/telegram_domains-extra.list": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
     "telegram/telegram_domains.dat": "0b78b6c2dec44cbc8ac69bfaebb7050425fd3f51d61ef39f4ae4859781da53ac",
@@ -18,9 +18,9 @@
       "categories": {
         "telegram": 21
       },
-      "revision": "5b941c3f36fdda413e62fe95a8657ec30a756195",
-      "sha256": "34f68feb04ec135e3a9da9f48c5509684ab250da607f0672fabcce8e34e74eb1",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/5b941c3f36fdda413e62fe95a8657ec30a756195/geosite.dat"
+      "revision": "23b189abf46677df0505d16c833fe602f66d309a",
+      "sha256": "3f7769abcdfbebf3cf5ba00f706c42d45629c62348fed92b88ff678c67a22000",
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/23b189abf46677df0505d16c833fe602f66d309a/geosite.dat"
     },
     "telegram_domains_itdog": {
       "normalized_count": 20,
@@ -30,9 +30,9 @@
     },
     "telegram_ips_runetfreedom": {
       "normalized_count": 12,
-      "revision": "4c7abfd93199ae6f9de4776266a32e0ecb80ff63",
+      "revision": "92fe40a26503eaef45c1f60dbaac72221525766d",
       "sha256": "53437464eec1ac4396b00e8b6ad427ed0cf54bfac6339575a2cef48d8753e961",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/4c7abfd93199ae6f9de4776266a32e0ecb80ff63/text/telegram.txt"
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/92fe40a26503eaef45c1f60dbaac72221525766d/text/telegram.txt"
     },
     "telegram_ipv4_itdog": {
       "normalized_count": 10,
