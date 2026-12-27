@@ -20,9 +20,9 @@
       "categories": {
         "ru-available-only-inside": 434
       },
-      "revision": "db10df730228fd8059e2a50c0ae280a0ea31203d",
-      "sha256": "79f418c309f932d58ee797d0c6f88242959fdb9bb340a5b0ce5ba1f6067130c9",
-      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/db10df730228fd8059e2a50c0ae280a0ea31203d/geosite.dat"
+      "revision": "df26656a2405c616329b00276783d67ef84abb20",
+      "sha256": "5bc22b8c6259c5ef320bf4db95b9980c8f1a108a41a7ac247428d85f78f7255e",
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-v2ray-rules-dat/df26656a2405c616329b00276783d67ef84abb20/geosite.dat"
     }
   }
 }
